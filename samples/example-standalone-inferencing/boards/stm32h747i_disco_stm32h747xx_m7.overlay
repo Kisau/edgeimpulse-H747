@@ -1,0 +1,15 @@
+
+
+
+/delete-node/ &sram2;
+
+/ {
+	chosen {
+		
+		zephyr,sram = &sram0;
+	};
+};
+
+&sram1 {
+	reg = <0x30000000 DT_SIZE_K(256)>;
+};

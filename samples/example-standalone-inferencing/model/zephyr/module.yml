@@ -1,4 +1,4 @@
-name: motion v60
+name: triangular v2
 build:
   cmake: .
   depends:
